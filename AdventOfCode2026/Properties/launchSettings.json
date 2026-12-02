@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AdventOfCode2026": {
+      "commandName": "Project",
+      "commandLineArgs": "C:\\Users\\sammy\\source\\AdventOfCode\\2026\\AdventOfCode2026\\AdventOfCode2026\\InputFiles\\"
+    }
+  }
+}
