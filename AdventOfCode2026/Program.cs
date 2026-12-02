@@ -78,6 +78,8 @@ namespace AdventOfCode2026
             {
                 if (part == 1)
                     return new Day1Part1();
+                else if (part == 2)
+                    return new Day1Part2();
             }
             return null;
         }
