@@ -1,5 +1,6 @@
 ﻿using AdventOfCode2026.Solutions;
 using AdventOfCode2026.Solutions.Day1;
+using AdventOfCode2026.Solutions.Day2;
 
 namespace AdventOfCode2026
 {
@@ -80,6 +81,12 @@ namespace AdventOfCode2026
                     return new Day1Part1();
                 else if (part == 2)
                     return new Day1Part2();
+            } else if (day == 2)
+            {
+                if (part == 1)
+                    return new Day2Part1();
+                else if (part == 2)
+                    return new Day2Part2();
             }
             return null;
         }
