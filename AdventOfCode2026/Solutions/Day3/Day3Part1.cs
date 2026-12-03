@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace AdventOfCode2026.Solutions.Day3
+﻿namespace AdventOfCode2026.Solutions.Day3
 {
     internal class Day3Part1 : ISolution
     {
@@ -37,7 +33,9 @@ namespace AdventOfCode2026.Solutions.Day3
                     {
                         Position pos2 = row[j];
                         int dist = pos2.Col - pos1.Col;
-                        if (treePositions.Contains(new Position(pos1.Row + dist, pos1.Col)) && treePositions.Contains(new Position(pos2.Row + dist, pos2.Col)))
+                        Position pos3 = new Position(pos1.Row + dist, pos1.Col);
+                        Position pos4 = new Position(pos2.Row + dist, pos2.Col);
+                        if (treePositions.Contains(pos3) && treePositions.Contains(pos4))
                             squareCount++;
                     }
                 }
